@@ -1,4 +1,10 @@
 {
   "_readme": "Verified VENUS collaboration papers added automatically (or manually) by arXiv ID, merged with the public ADS library by scripts/update_pubs.py. Deduplicated by arXiv ID and bibcode.",
-  "arxiv_ids": []
+  "arxiv_ids": [
+    "2612.02562",
+    "2611.08630",
+    "2611.33142",
+    "2610.33161",
+    "2609.30440"
+  ]
 }

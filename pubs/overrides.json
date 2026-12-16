@@ -37,5 +37,26 @@
   "2025jwst.prop.6882F": {
     "blurb": "The VENUS survey design: uniform NIRCam 10-filter imaging of 60 massive lensing clusters in Cycle 4, followed by NIRSpec/MSA spectroscopy and multi-epoch NIRCam imaging in the 10 best-selected clusters in Cycle 5.",
     "figure": "images/cover_key.png"
+  },
+  "2612.02562": {
+    "blurb": "A search of 58 VENUS lensing clusters identifies SJ0615-3584, a strongly lensed galaxy candidate at z ≈ 14.9 behind SPT-CL J0615-5746. Magnified by a factor of ~25-50, this unresolved ultra-faint source (< 15 pc) may trace compact, cluster-scale assembly at cosmic dawn."
+  },
+  "2611.08630": {
+    "blurb": "Strong-lensing mass models built with glafic for all 60 VENUS galaxy clusters, constrained by ~4500 multiple images including ~1150 newly identified with JWST. The sample reaches a median Einstein radius of ~30\" (extending to ~60\") for z = 9 sources, consistent with standard cold dark matter predictions."
+  },
+  "2611.33142": {
+    "blurb": "Parametric AstroLensPy strong-lensing models for the 57 VENUS clusters observed in Cycle 4, constrained by 5013 images across 1733 multiply imaged systems with 0.54\" average RMS precision. Together they yield 191 arcmin² magnified by |μ| ≥ 3 at z = 10, forming the largest homogeneous cluster lens model set to date."
+  },
+  "2610.33161": {
+    "blurb": "Discovery and JWST/NIRSpec confirmation of SN Ares behind MACS J0308.9+2645, the highest-redshift Type IIb supernova spectroscopically identified to date (z = 1.276). Lens modeling indicates that SN Ares is the first arriving image and is predicted to reappear twice near the cluster center in over 70 years."
+  },
+  "2609.30440": {
+    "blurb": "Discovery and JWST/NIRSpec confirmation of SN Helios, a strongly lensed Type II supernova at z = 3.34 behind RXC J0018.5+1626 with an undetected ultra-faint host. Cluster lens models magnify the image by μ ≈ 10-20 and predict a next appearance in 2-6 years, opening time-delay cosmography beyond z = 3."
+  },
+  "2609.28474": {
+    "blurb": "VENUS-CLJ0152-QG1, a triply imaged massive quiescent galaxy at z ≈ 5.18 resolved on 70 pc scales behind CL J0152.7-1357. Its extended, low-density core and offset ionized gas suggest that early massive galaxies may quench without a compact central starburst phase."
+  },
+  "2607.14355": {
+    "blurb": "First characterization of the strongly lensed (μ ~ 53) host galaxy of SN Eos at z = 5.13, an ultra-faint Lyman-alpha emitter with very weak [O III] suggesting < 1% solar metallicity. The discovery points to a potentially elevated core-collapse supernova rate in metal-poor early galaxies."
   }
 }
