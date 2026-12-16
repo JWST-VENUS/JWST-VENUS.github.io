@@ -304,7 +304,7 @@
       <header>
         <h2>Publications</h2>
         <p class="pubs-lead">
-          Scientific results from the VENUS survey. This list is generated automatically from the
+          Scientific results from the VENUS survey. This list is updated automatically from arXiv, ADS, and the
           <a href="https://ui.adsabs.harvard.edu/public-libraries/81Jnu02bT_-A-8TngvUXPA" target="_blank" rel="noopener">public ADS library</a>
           maintained by the collaboration.
         </p>
@@ -382,6 +382,11 @@
         return cut.slice(0, cut.lastIndexOf(' ')) + ' ...';
       }
 
+      function overrideFor(pub, overrides) {
+        if (!overrides) return null;
+        return overrides[pub.bibcode] || (pub.arxiv && overrides[pub.arxiv]) || null;
+      }
+
       function cardHTML(pub, ov) {
         const adsUrl = 'https://ui.adsabs.harvard.edu/abs/' + encodeURIComponent(pub.bibcode) + '/abstract';
         const figure = (ov && ov.figure) || pub.figure;
@@ -422,7 +427,7 @@
             try { overrides = await ovResp.json(); } catch (e) { /* optional */ }
           }
 
-          const pubs = (data.publications || []).filter(p => !(overrides[p.bibcode] || {}).hide);
+          const pubs = (data.publications || []).filter(p => !(overrideFor(p, overrides) || {}).hide);
 
           // group by year, newest first (input already sorted by date desc)
           const years = [];
@@ -436,7 +441,7 @@
           let html = '';
           years.forEach(y => {
             html += '<div class="pub-year-section"><h3 class="pub-year-title">' + esc(y) + '</h3>';
-            byYear[y].forEach(p => { html += cardHTML(p, overrides[p.bibcode]); });
+            byYear[y].forEach(p => { html += cardHTML(p, overrideFor(p, overrides)); });
             html += '</div>';
           });
 

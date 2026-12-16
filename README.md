@@ -10,20 +10,26 @@ Public website of the JWST VENUS Treasury survey: https://jwst-venus.github.io/
 - `assets/` - theme (HTML5 UP "Spectral") CSS/JS
 - `icon/` - logos and favicons
 
-## Publications automation
+## Publications automation (2 layers)
 
-`pubs.html` renders `pubs/pubs.json`, which is regenerated daily from the public
-ADS library by a GitHub Action (`.github/workflows/update-publications.yml`,
-running `scripts/update_pubs.py`). For each new paper with an arXiv id, the
-script also downloads the first figure of the arXiv HTML version into
-`pubs/figures/<arxiv_id>.jpg` as a default key figure.
+`pubs.html` renders `pubs/pubs.json` merged with manual curations from `pubs/overrides.json`:
+
+1. **Daily GitHub Action (`.github/workflows/update-publications.yml`, 06:17 UTC)**:
+   Runs `scripts/update_pubs.py`, which fetches the
+   [public ADS library](https://ui.adsabs.harvard.edu/public-libraries/81Jnu02bT_-A-8TngvUXPA),
+   merges any verified arXiv IDs in `pubs/extra_papers.json` (falling back to the arXiv API if ADS
+   has not indexed a brand-new paper yet), deduplicates by arXiv ID / bibcode, downloads missing
+   HTML first figures as fallback, and commits `pubs/pubs.json` / `pubs/figures/`.
+2. **Weekly autopilot (`tools/pubs/run_weekly.py`, Monday 08:00 Toronto via launchd)**:
+   Runs `sweep_venus.py` (ADS + arXiv search for new VENUS / GO 6882 / GO 12581 papers and audit
+   for missing figures/blurbs) and invokes Antigravity CLI (`agy`) to verify primary sources and
+   `team.html` coauthorship, extract clean key figures from PDFs, write 1–2 sentence blurbs into
+   `pubs/overrides.json`, append verified VENUS team papers to `pubs/extra_papers.json`, push to
+   `main`, and e-mail a summary report. External-team public-data papers are deferred for review.
 
 To curate an entry (better figure, custom 1-2 sentence blurb, or hide it),
-edit `pubs/overrides.json` - the automation never touches that file.
-Adding a paper to the site = add it to the ADS library
-(https://ui.adsabs.harvard.edu/public-libraries/81Jnu02bT_-A-8TngvUXPA);
-it appears on the site after the next workflow run (or trigger the workflow
-manually from the Actions tab).
+edit `pubs/overrides.json` keyed by **arXiv ID** (recommended, e.g. `"2602.14074"`) or ADS
+bibcode — `pubs.html` checks both, so overrides survive ADS bibcode changes on journal publication.
 
 Notes:
 - No API token is required (the script falls back to the anonymous ADS UI
