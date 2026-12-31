@@ -3,7 +3,7 @@
     "id": "81Jnu02bT_-A-8TngvUXPA",
     "name": "JWST-VENUS",
     "url": "https://ui.adsabs.harvard.edu/public-libraries/81Jnu02bT_-A-8TngvUXPA",
-    "date_last_modified": "2026-11-11T14:19:41.077930"
+    "date_last_modified": "2026-12-30T14:16:53.462612"
   },
   "publications": [
     {
@@ -68,7 +68,7 @@
       "doctype": "article",
       "doi": "10.3847/1538-4357/aec2bc",
       "arxiv": "2601.06015",
-      "citations": 0,
+      "citations": 42,
       "abstract": "We report the identification of a pair of faint little red dots (LRDs), dubbed Red Eyes, in a strongly lensed galaxy at z ~ 7 behind the PLCK G004.5-19.5 cluster, identified from the JWST Treasury program VENUS. Red Eyes are spatially resolved on the image plane with distinct colors, while the critical curve lies far north of Red Eyes, clearly requiring two different LRDs rather than a single LRD. Red Eyes is an extremely close pair of LRDs separated by ~150 pc in the source plane with a magnification of μ ~ 11, which consistently explains another counterimage detected to the NW. Red Eyes is hosted in a typical star-forming galaxy with M<SUB>UV,int</SUB> ~ -19, but its own UV emission is very faint (M<SUB>UV,int</SUB> ≳ -17). Moreover, Red Eyes lies at a position offset from the galaxy component. If observed without lensing, Red Eyes would appear as a typical star-forming galaxy at z ~ 7 with M<SUB>UV</SUB> ~ -19, without unambiguous LRD signatures in either morphology or SED. These results suggest that multiple off-center LRDs, similar to Red Eyes, may be commonly hidden in typical high-z star-forming galaxies. In this case, various plausible scenarios may emerge, one of which is that intermediate-mass black holes (IMBHs) with M<SUB>BH</SUB> ~ 10<SUP>4--6</SUP> M<SUB>⊙</SUB> may form in star clusters in a stellar disk and contribute to the growth of the central supermassive black hole via mergers, with some IMBHs detectable as luminous LRDs in a sufficiently active and massive phase.",
       "figure": "pubs/figures/2601.06015.jpg"
     },
